@@ -206,6 +206,6 @@ Explore the different views of the Mobile Sales Analysis Dashboard.
 
 | Dashboard View | Screenshot |
 |---|---|
-| **1. Main Dashboard** | [View Dashboard Screenshot](Screenshots/dashboard.png) |
+| **1. Main Dashboard** | [View Dashboard Screenshot](https://github.com/abhishekvishwakarma123/Mobile-Sales-Analysis-Dashboard-Power-BI/blob/main/Snapshot%20of%20the%20Dashboard.png) |
 | **2. MTD Report (Month-to-Date)** | [View MTD Report](Screenshots/mtd-report.png) |
 | **3. Same Period Last Year** | [View Previous Year Report](Screenshots/same-period-last-year.png) |
