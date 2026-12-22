@@ -199,3 +199,13 @@ It helps business users:
 **Overall Outcome:** Developed an interactive Business Intelligence solution that converts raw mobile sales records into an organized sales reporting and analysis dashboard.
 
 ⭐ If you find this project useful, feel free to explore the repository and share your feedback!
+
+## 📸 Dashboard Screenshots & Demo
+
+Explore the different views of the Mobile Sales Analysis Dashboard.
+
+| Dashboard View | Screenshot |
+|---|---|
+| **1. Main Dashboard** | [View Dashboard Screenshot](Screenshots/dashboard.png) |
+| **2. MTD Report (Month-to-Date)** | [View MTD Report](Screenshots/mtd-report.png) |
+| **3. Same Period Last Year** | [View Previous Year Report](Screenshots/same-period-last-year.png) |
