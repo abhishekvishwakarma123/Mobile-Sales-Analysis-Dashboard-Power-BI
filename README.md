@@ -209,3 +209,24 @@ Explore the different views of the Mobile Sales Analysis Dashboard.
 | **1. Main Dashboard** | [View Dashboard Screenshot](https://github.com/abhishekvishwakarma123/Mobile-Sales-Analysis-Dashboard-Power-BI/blob/main/Snapshot%20of%20the%20Dashboard.png) |
 | **2. MTD Report (Month-to-Date)** | [View MTD Report](Screenshots/mtd-report.png) |
 | **3. Same Period Last Year** | [View Previous Year Report](Screenshots/same-period-last-year.png) |
+
+
+
+
+
+## 📸 Dashboard Screenshots & Demo
+
+### 1. Main Dashboard
+![Main Dashboard](Screenshots/dashboard.png)
+
+[🔗 View Full Dashboard Screenshot](https://github.com/abhishekvishwakarma123/Mobile-Sales-Analysis-Dashboard-Power-BI/blob/main/Snapshot%20of%20the%20Dashboard.png)
+
+### 2. MTD Report (Month-to-Date)
+![MTD Report](Screenshots/mtd-report.png)
+
+[🔗 View Full MTD Report](Screenshots/mtd-report.png)
+
+### 3. Same Period Last Year
+![Same Period Last Year](Screenshots/same-period-last-year.png)
+
+[🔗 View Full Previous Year Report](Screenshots/same-period-last-year.png)
